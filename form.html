@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <link rel="stylesheet" href="css/forms.css" />
+  </head>
+  <body>
+    <header>
+      <h1>HTML Forms</h1>
+    </header>
+    <main>
+      <form name="FormName" action="form.html" method="get">
+        <p class="formbox">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" maxlength="75" placeholder="instruction" value="" minlength="10" required autocomplete="username" autofocus tabindex="1" />
+        </p>
+        <p class="formbox">
+          <label for="pass">Password</label>
+          <input type="password" id="pass" name="pass" maxlength="50" minlength="4" required autocomplete="off" tabindex="4" />
+        </p>
+        <p class="formbox">
+          <label for="alive">Are you alive?</label>
+          <input type="checkbox" id="alive" name="alive" value="yes" checked tabindex="2"/>
+        </p>
+        <p class="formbox">
+          <fieldset>
+            <legend>Favourite Genre</legend>
+
+            <label for="fav-rock">Rock</label>
+            <input type="radio" id="fav-rock" name="fav" value="rock" checked tabindex="3" class="input--large" />
+
+            <label for="fav-reggae">Reggae</label>
+            <input type="radio" id="fav-reggae" name="fav" value="reggae" tabindex="5" />
+
+            <label for="fav-blues">Blues</label>
+            <input type="radio" id="fav-blues" name="fav" value="blues" tabindex="7"/>
+          </fieldset>
+        </p>
+        <p class="formbox">
+          <label for="prov">Province</label>
+          <select id="prov" name="prov" tabindex="4">
+            <option value="" selected>Please pick a province</option>
+            <optgroup label="West">
+              <option value="AB">Alberta</option>
+            </optgroup>
+            <optgroup label="East">
+              <option value="ON">Ontario</option>
+              <option value="QC">Quebec</option>
+            </optgroup>
+          </select>
+        </p>
+        <p class="formbox">
+          <label for="comments">Comments</label>
+          <textarea id="comments" name="comments" placeholder="awesome"></textarea>
+        </p>
+        <p class="formbox buttons">
+          <button>Login</button>
+          <input type="reset" value="clear"/>
+        </p>
+      </form>
+    </main>
+  </body>
+</html>
